@@ -1,0 +1,6 @@
+{
+  "name": "Kaaryan Labs University ERP — IQAC Dashboard",
+  "description": "Internal Quality Assurance Cell (IQAC) Dashboard for Kaaryan Labs University ERP. Monitor institutional quality, NAAC & NBA accreditation readiness, AQAR/SSR management, academic audits, outcomes attainment, and continuous improvement.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
